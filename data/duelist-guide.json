@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "game": "Path of Exile 2",
+    "class": "Duelist",
+    "defaultAscendancy": "Master-at-Arms",
+    "updatedAt": "2026-12-22"
+  },
+  "builds": [
+    {
+      "id": "2h-stance-combo",
+      "name": "양손 검 · 태세 콤보",
+      "ascendancy": "Master-at-Arms / Knight",
+      "weaponSets": {
+        "set1": "주력 양손 검 (클리어·보스 딜)",
+        "set2": "보조 무기/방패 또는 기동 세팅"
+      },
+      "skillTiers": [
+        {
+          "tier": "Tier 1 (초반)",
+          "levelRange": "Lv.1~",
+          "coreCombo": "Bloodied Blade → Charged Slash",
+          "notes": "태세 유지·점화/출혈 연계 확인"
+        },
+        {
+          "tier": "Tier 3+",
+          "levelRange": "중반",
+          "coreCombo": "Earthrend / Intimidate 연계",
+          "notes": "광역 파열·기절 축적 타이밍 체크"
+        },
+        {
+          "tier": "Tier 5~11",
+          "levelRange": "후반 캠페인",
+          "coreCombo": "Blade Plunge / Cyclone / Worldcutter",
+          "notes": "보스 패턴 사이 채널링 안전각 확보"
+        }
+      ]
+    }
+  ],
+  "quests": [
+    { "id": "act1", "title": "Act 1 — 기본 젬 세팅 & 저항 확보" },
+    { "id": "act2", "title": "Act 2 — 무기 세트 스왑 동선 점검" },
+    { "id": "act3", "title": "Act 3 — 첫 전직·스킬 포인트 체크" },
+    { "id": "act4", "title": "Act 4 — 보스 패턴·생존 기어 갱신" },
+    { "id": "act5", "title": "Act 5 — 엔드게임 전환 준비" },
+    { "id": "act6", "title": "Act 6 — 캠페인 완료 & 매핑 세팅" }
+  ]
+}
