@@ -1,47 +1,55 @@
 {
   "meta": {
     "game": "Path of Exile 2",
+    "patch": "1.0.0 + Week 1 Hotfix",
+    "league": "Conquerors of Wraeclast",
     "class": "Duelist",
-    "defaultAscendancy": "Master-at-Arms",
+    "targetAscendancy": "Master-at-Arms",
     "updatedAt": "2026-12-22"
   },
   "builds": [
     {
-      "id": "2h-stance-combo",
-      "name": "양손 검 · 태세 콤보",
-      "ascendancy": "Master-at-Arms / Knight",
+      "id": "cyclone-stance-final",
+      "name": "양손 검 Cyclone · 태세 전환 (중간 이상 보장형)",
+      "ascendancies": ["Master-at-Arms"],
       "weaponSets": {
-        "set1": "주력 양손 검 (클리어·보스 딜)",
-        "set2": "보조 무기/방패 또는 기동 세팅"
+        "set1": "양손 검 (높은 물리 피해 + 공속, Iron Rune 장착)",
+        "set2": "보조/기동·패리 세팅 (보스 패턴 회피 및 태세 전환)"
       },
       "skillTiers": [
         {
-          "tier": "Tier 1 (초반)",
-          "levelRange": "Lv.1~",
-          "coreCombo": "Bloodied Blade → Charged Slash",
-          "notes": "태세 유지·점화/출혈 연계 확인"
+          "tier": "Lv.1~13 (Act 1)",
+          "levelRange": "Lv.1~13",
+          "coreCombo": "Bloodied Blade + Charged Slash",
+          "notes": "보조 젬: Martial Tempo(공속) → Brutality(물리). 2소켓 유지, 장비는 저항·생명력 우선."
         },
         {
-          "tier": "Tier 3+",
-          "levelRange": "중반",
-          "coreCombo": "Earthrend / Intimidate 연계",
-          "notes": "광역 파열·기절 축적 타이밍 체크"
+          "tier": "Lv.14~31 (Act 2~3)",
+          "levelRange": "Lv.14~31",
+          "coreCombo": "Earthrend + Intimidate",
+          "notes": "보조 젬: 범위 조절 + Close Combat + 기절 축적. Lesser Jeweller's Orb로 주력기 3소켓 개방. Act 3 첫 전직 완료."
         },
         {
-          "tier": "Tier 5~11",
-          "levelRange": "후반 캠페인",
-          "coreCombo": "Blade Plunge / Cyclone / Worldcutter",
-          "notes": "보스 패턴 사이 채널링 안전각 확보"
+          "tier": "Lv.32~50 (Act 4~5)",
+          "levelRange": "Lv.32~50",
+          "coreCombo": "Blade Plunge(진입) → Cyclone(주력)",
+          "notes": "보조 젬: Martial Tempo + Close Combat + Rage/Momentum + Fortify. 1주차 버프된 Cyclone 전환 구간."
+        },
+        {
+          "tier": "Lv.51+ (Act 6 ~ 아틀라스)",
+          "levelRange": "Lv.51+",
+          "coreCombo": "Cyclone(맵핑) + Worldcutter(보스)",
+          "notes": "Greater Jeweller's Orb로 4소켓 개방. 원소 저항 75% 캡, 장화 이속 25%+, 무기 물리 룬 고정."
         }
       ]
     }
   ],
   "quests": [
-    { "id": "act1", "title": "Act 1 — 기본 젬 세팅 & 저항 확보" },
-    { "id": "act2", "title": "Act 2 — 무기 세트 스왑 동선 점검" },
-    { "id": "act3", "title": "Act 3 — 첫 전직·스킬 포인트 체크" },
-    { "id": "act4", "title": "Act 4 — 보스 패턴·생존 기어 갱신" },
-    { "id": "act5", "title": "Act 5 — 엔드게임 전환 준비" },
-    { "id": "act6", "title": "Act 6 — 캠페인 완료 & 매핑 세팅" }
+    { "id": "act1", "title": "Act 1 — 무기 물리% 확인 & 2소켓 기본기 세팅" },
+    { "id": "act2", "title": "Act 2 — Earthrend 전환 & 장화 이속 확보" },
+    { "id": "act3", "title": "Act 3 — Master-at-Arms 전직 & 주력기 3소켓(Lesser Jeweller)" },
+    { "id": "act4", "title": "Act 4 — Cyclone 전환 & 저항 룬(Artificer's Orb) 보강" },
+    { "id": "act5", "title": "Act 5 — Conquerors 미션 & 생존 기어 갱신" },
+    { "id": "act6", "title": "Act 6 — 저항 75% 캡 완성 & 아틀라스 진입" }
   ]
 }
