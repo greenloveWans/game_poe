@@ -1,0 +1,8 @@
+{
+  "name": "PoE2 Duelist Guide",
+  "short_name": "Duelist PWA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0f12",
+  "theme_color": "#0d0f12"
+}
